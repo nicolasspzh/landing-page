@@ -1,7 +1,7 @@
 body{
     display: flex;
-
     font-family: "Roboto Thin", sans-serif;
+    margin: 0;
 }
 a{
     text-decoration: none;
@@ -18,6 +18,14 @@ button{
     padding-left: 15px;
     border-radius: 7px;
 }
+
+img {
+    border-radius: 8px;
+}
+.buttonoben{
+    border: none;
+}
+
 .oben{
     display: flex;
     background: #1F2937;
@@ -72,8 +80,133 @@ button{
     display: flex;
     flex-direction: column;
     max-width: 500px;
+    padding-right: 30px;
 }
 .container{
     display: flex;
-    flex: 1;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
 }
+
+.mitte {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.zweitertitel {
+    display: flex;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    justify-content: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.kästchen{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-shrink: 0;
+    gap: 30px;
+}
+
+.text{
+    display: flex;
+    padding-top: 20px;
+    text-align: center;
+
+}
+
+.item{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.zweitemitte {
+    display: flex;
+    background-color: #E5E7EB;
+    flex-direction: column;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    margin-top: 50px;
+    width: 100%;
+}
+
+.spruch {
+    display: flex;
+    justify-content: center;
+    font-weight: 300;
+    font-size: 36px;
+    font-style: italic;
+    color: #1F2937;
+}
+
+.autor {
+    display: flex;
+    font-weight: bold;
+    justify-content: end;
+    color: #1F2937;
+}
+
+.unten{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3882F6;
+    margin: 100px;
+    padding: 50px;
+    border-radius: 10px;
+}
+
+.buttonunten{
+    border: 2px solid white;
+}
+.textvier{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+.buttonuntenklasse{
+    padding: 30px;
+}
+
+.inhalt-zweitemitte{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: center;
+    width: 1200px;
+}
+
+.untererviertertext {
+    color: white;
+}
+
+.unterertext {
+    height: 60px;
+    width: 600px;
+}
+
+.zuunterst {
+    width: 100%;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1F2937;
+    color: white;
+    width: 100%;
+    padding: 32px;
+    box-sizing: border-box;
+}
+
+
